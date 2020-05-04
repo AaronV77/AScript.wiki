@@ -1,8 +1,10 @@
 Welcome to the AScript wiki!
 
-Goals:
+Goal / Objective:
 
-    - To make a C / Bash / Python interpreter for my shell.
+    My objective for AScript is to take syntax from both C and Python programming languages and take the 
+    functionality from the Bash scripting language. I'm creating this interpreted language for the Thursday Shell 
+    so that user files can be designed and used. 
 
 Operators:
 
