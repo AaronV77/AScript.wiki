@@ -1,9 +1,11 @@
 Welcome to the AScript wiki!
 
 Goals:
-    - To make a C / Bash / Python interpreture for my shell.
 
-Operators: 
+    - To make a C / Bash / Python interpreter for my shell.
+
+Operators:
+
     Arithmetic Operators:
     +   -   /   *   --  ++
 
@@ -17,13 +19,11 @@ Operators:
     - Don't worry about them just yet...
 
 Function Syntax:
+
     Notes:
         - The function syntax will be similar to python in that anything can be returned.
-        - I like the comment mechanims on defining variable types, this could get complicated
-        in the future, but easier read. If "void" is given in the comment before a function then
-        the return will be ignored if given. 
-        - For declaration of a function, it needs to come before a function that uses it. There can
-        be an update that allows for a simple declaration to be used later on.
+        - I like the comment mechanisms on defining variable types, this could get complicated in the future, but easier read. If "void" is given in the comment before a function then the return will be ignored if given. 
+        - For the declaration of a function, it needs to come before a function that uses it. There can be an update that allows for a simple declaration to be used later on.
 
     - The way a function will resemeble is as the following:
 
@@ -46,14 +46,13 @@ Function Syntax:
         }
 
 If, For, and While Syntax:
+
     Notes:
-        - I am not supporting do-while and switch statments yet. For the future.
+        - I am not supporting do-while and switch statements yet. For the future.
     
-    - If statment example:
-        - I don't want the opening and closing brackets but if I don't have them then I will need to 
-        rely on indentation to understand when a function is done and when one is still going. This complicated
-        is then reuseable in for loops, funcitons, and anything else.
-        - I want to use the elif to consolidate the typding down.
+    - If statement example:
+        - I don't want the opening and closing brackets but if I don't have them then I will need to rely on indentation to understand when a function is done and when one is still going. This complicated is then reusable in for loops, functions, and anything else.
+        - I want to use the elif to consolidate the typing down.
 
         //Python
         if counter:
@@ -78,8 +77,8 @@ If, For, and While Syntax:
         } else {
         }
 
-    - For Loop Statments example:
-        - Using commas because it is similar to the funciton arguments.
+    - For Loop Statements example:
+        - Using commas because it is similar to the function arguments.
         - This will need to be improved later on in the development of AScript.
 
         //Python
@@ -118,6 +117,7 @@ If, For, and While Syntax:
         }
 
 Variables:
+
     //Python
     var = 10
 
@@ -131,6 +131,7 @@ Variables:
     "datatype (comment)" var = 10;
 
 Commands:
+
     - Is support any shell command that is available on the system. 
     - If a command that is found is not avaiable on the system, raise a runtime error.
     - Anything that comes after the command is considered input to the command.
@@ -140,6 +141,7 @@ Commands:
     echo(Devin is $var years old.)
 
 Data-Structures Syntax:
+
     - Supported data-structures are lists (python)
 
     //AScript
@@ -150,17 +152,20 @@ Data-Structures Syntax:
         Printing Everything: show
 
 Built-ins:
+
     - Is the path a directory or file with the options of -d and -f. 
     - Environment commands will collect the environment changes and do something with them.
-    - Aliasas will use the alias option and then whatever comes after it. 
+    - Aliases will use the alias option and then whatever comes after it. 
 
 Other Syntax:
+
     - Not worrying about space indentation or any spacing anywhere.
     - Having semicolons to represent when a line is finished.
-    - Not having a main function is needed within the script file.
+    - Not having the main function is needed within the script file.
     - You don't have to declare an environment, argc, or argv in the main function parameters.
-    - Have the datatypes be wrapped in double quotes to signify that they are important to the interperter. 
-      Since we "commander" doing this the hard way it will improve our over efficiency of figuring out the datatypes.
-      This syntax will also be used in commenting and allow the system to be both single and multiple lines. If I were 
-      to do the C sytnax for cmments then I would have to support two different types of mechanims and I don't want to do that now.
-    - For comments lets keep it with the "//" C syntax. 
+    - Have the datatypes be wrapped in double quotes to signify that they are important to the interpreter. 
+      Since we "commander" doing this the hard way it will improve our over the efficiency of figuring out the 
+      datatypes. This syntax will also be used in commenting and allow the system to be both single and multiple 
+      lines. If I were to do the C syntax for comments then I would have to support two different types of 
+      mechanisms and I don't want to do that now.
+    - For comments, lets keep it with the "//" C syntax. 
